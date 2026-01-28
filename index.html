@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+     <h2>Testing CORS</h2>
+  <button onclick="testAPI()">Call API</button>
+
+  <script>
+    function testAPI() {
+      fetch("http://localhost:3000/test")
+        .then(res => res.json())
+        .then(data => console.log("Success:", data))
+        .catch(err => console.log("Error:", err));
+    }
+  </script>
+    
+</body>
+</html>
